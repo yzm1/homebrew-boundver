@@ -1,5 +1,5 @@
 class Boundver < Formula
-  desc "A Git-aware lockfile and CI check for contracts shared across components"
+  desc "Git-aware lockfile and CI checks for contracts shared across components"
   homepage "https://github.com/yzm1/boundver"
   url "https://github.com/yzm1/boundver/releases/download/v0.19.0/boundver-0.19.0.pyz"
   sha256 "ad7dbce9784f27eb0a04acfc775335676b393dd6e00533f6bccd289ee122ef95"
